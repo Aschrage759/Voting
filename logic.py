@@ -53,8 +53,7 @@ class Logic(QMainWindow, Ui_MainWindow):
         if not voter_id:
             self.label_2.show()
             return
-
-        # AI assistance was used to improve ID validation.
+            
         if not voter_id.isascii() or not voter_id.isdigit():
             self.label_3.show()
             return
