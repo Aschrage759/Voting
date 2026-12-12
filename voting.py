@@ -37,7 +37,6 @@ class Voting:
             writer = csv.writer(file)
             writer.writerow([voter_id, candidate])
 
-    # AI assistance was used to expand the voting results.
     def display_results(self) -> None:
         """Display voting history and totals in the console."""
         john_votes = 0
